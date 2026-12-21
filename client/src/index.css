@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+:root { color-scheme: dark; }
+body {
+  font-family: "Chakra Petch", system-ui, sans-serif;
+  background: #0d1030;
+  background-image: radial-gradient(circle at 15% 0%, #25206b 0%, transparent 45%),
+                    radial-gradient(circle at 100% 100%, #0b4a52 0%, transparent 40%);
+  background-attachment: fixed;
+  color: #eceaff;
+  min-height: 100vh;
+}
+:focus-visible { outline: 2px solid #5eead4; outline-offset: 2px; }
