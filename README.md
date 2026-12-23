@@ -3,7 +3,7 @@
 
 A web-based Rock-Paper-Scissors game with customizable moves, dynamic rules, cryptographic fairness verification (HMAC-SHA256) and a help chatbot.
 
-
+**Live demo:** https://rock-paper-scissors-zm83.onrender.com
 **Author:** T.M. Redwan Shahriar Shubho
 
 ## Features
